@@ -1,0 +1,5 @@
+raw/cookies.txt
+raw/doc_page.html
+tmp/
+.DS_Store
+__pycache__/
