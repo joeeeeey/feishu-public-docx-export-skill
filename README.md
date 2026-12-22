@@ -12,3 +12,7 @@ python3 scripts/feishu_to_markdown.py --raw raw/merged_blocks.json --docs docs
 ```
 
 Do not commit `raw/cookies.txt` or `raw/doc_page.html`.
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
